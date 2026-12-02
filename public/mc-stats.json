@@ -1,14 +1,7 @@
 {
   "serverIp": "mc.n-server.org",
-  "lastUpdated": "2026-12-01T15:12:19.158Z",
+  "lastUpdated": "2026-12-02T13:10:55.545Z",
   "history": [
-    {
-      "date": "2026-08-24",
-      "min": 2,
-      "avg": 12,
-      "max": 54,
-      "_count": 730
-    },
     {
       "date": "2026-08-25",
       "min": 0,
@@ -701,6 +694,13 @@
       "avg": 14,
       "max": 25,
       "_count": 2
+    },
+    {
+      "date": "2026-12-02",
+      "min": 14,
+      "avg": 14,
+      "max": 14,
+      "_count": 1
     }
   ],
   "players": [
@@ -708,14 +708,12 @@
       "uuid": "",
       "username": "DEN",
       "lastSeen": "2026-09-03T12:24:25.089Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.05
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -734,7 +732,7 @@
       "lastSeen": "2026-11-25T12:03:39.957Z",
       "totalPlayHours": 1.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 1.5,
       "_playDates": {
@@ -745,13 +743,12 @@
       "uuid": "",
       "username": "GOLLE",
       "lastSeen": "2026-10-19T12:00:47.893Z",
-      "totalPlayHours": 19.6,
+      "totalPlayHours": 18,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 19.6,
+      "playHoursLast90Days": 18,
       "_playDates": {
-        "2026-09-03": 1.55,
         "2026-09-14": 1.5,
         "2026-09-19": 1.5,
         "2026-09-20": 1.5,
@@ -770,13 +767,12 @@
       "uuid": "",
       "username": "SamSAMm",
       "lastSeen": "2026-10-17T16:33:50.528Z",
-      "totalPlayHours": 14.7,
+      "totalPlayHours": 9.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 14.7,
+      "playHoursLast90Days": 9.7,
       "_playDates": {
-        "2026-09-03": 4.95,
         "2026-09-04": 2.6,
         "2026-09-05": 1.1,
         "2026-09-12": 1.5,
@@ -788,13 +784,12 @@
       "uuid": "",
       "username": "Famak0312",
       "lastSeen": "2026-11-13T17:58:24.123Z",
-      "totalPlayHours": 67.3,
+      "totalPlayHours": 64.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 67.3,
+      "playHoursLast90Days": 64.7,
       "_playDates": {
-        "2026-09-03": 2.6,
         "2026-09-04": 7.65,
         "2026-09-05": 1.5,
         "2026-09-08": 3,
@@ -829,13 +824,12 @@
       "uuid": "",
       "username": "ob_stacle",
       "lastSeen": "2026-11-29T11:26:53.468Z",
-      "totalPlayHours": 95.8,
+      "totalPlayHours": 93,
       "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 34.5,
-      "playHoursLast90Days": 95.8,
+      "playHoursLast90Days": 93,
       "_playDates": {
-        "2026-09-03": 2.75,
         "2026-09-04": 1.8,
         "2026-09-05": 4.25,
         "2026-09-08": 3,
@@ -885,14 +879,13 @@
     {
       "uuid": "",
       "username": "Regvel",
-      "lastSeen": "2026-11-27T14:39:22.732Z",
-      "totalPlayHours": 47.5,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
-      "playHoursLast30Days": 6,
-      "playHoursLast90Days": 47.5,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 48,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 3,
+      "playHoursLast30Days": 7.5,
+      "playHoursLast90Days": 48,
       "_playDates": {
-        "2026-09-03": 0.95,
         "2026-09-07": 1.5,
         "2026-09-19": 3,
         "2026-09-20": 3,
@@ -917,7 +910,8 @@
         "2026-11-04": 1.5,
         "2026-11-15": 1.5,
         "2026-11-22": 1.5,
-        "2026-11-27": 1.5
+        "2026-11-27": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -926,11 +920,10 @@
       "lastSeen": "2026-11-29T11:26:53.468Z",
       "totalPlayHours": 37.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 4.5,
+      "playHoursLast7Days": 3,
       "playHoursLast30Days": 16.5,
       "playHoursLast90Days": 37.5,
       "_playDates": {
-        "2026-09-03": 0.05,
         "2026-09-07": 1.5,
         "2026-09-13": 1.5,
         "2026-09-20": 1.5,
@@ -1029,13 +1022,12 @@
       "uuid": "",
       "username": "42345256",
       "lastSeen": "2026-10-15T11:52:46.923Z",
-      "totalPlayHours": 10.6,
+      "totalPlayHours": 9,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 10.6,
+      "playHoursLast90Days": 9,
       "_playDates": {
-        "2026-09-03": 1.55,
         "2026-09-15": 1.5,
         "2026-09-19": 1.5,
         "2026-09-20": 1.5,
@@ -1059,13 +1051,12 @@
       "uuid": "",
       "username": "Danuk2009",
       "lastSeen": "2026-11-22T15:30:59.757Z",
-      "totalPlayHours": 41,
+      "totalPlayHours": 38.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 6,
-      "playHoursLast90Days": 41,
+      "playHoursLast90Days": 38.4,
       "_playDates": {
-        "2026-09-03": 2.55,
         "2026-09-04": 0.8,
         "2026-09-05": 4.6,
         "2026-09-06": 3,
@@ -1114,13 +1105,12 @@
       "uuid": "",
       "username": "Qwizz_51",
       "lastSeen": "2026-11-01T15:42:48.028Z",
-      "totalPlayHours": 62.5,
+      "totalPlayHours": 55,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 62.5,
+      "playHoursLast90Days": 55,
       "_playDates": {
-        "2026-09-03": 7.5,
         "2026-09-04": 10.05,
         "2026-09-05": 2.95,
         "2026-09-06": 1.5,
@@ -1177,13 +1167,12 @@
       "uuid": "",
       "username": "Kat211",
       "lastSeen": "2026-10-28T09:15:56.189Z",
-      "totalPlayHours": 8.2,
+      "totalPlayHours": 7.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 8.2,
+      "playHoursLast90Days": 7.5,
       "_playDates": {
-        "2026-09-03": 0.7,
         "2026-09-06": 1.5,
         "2026-09-27": 1.5,
         "2026-10-26": 1.5,
@@ -1195,13 +1184,12 @@
       "uuid": "",
       "username": "gogolt14",
       "lastSeen": "2026-11-22T15:30:59.757Z",
-      "totalPlayHours": 33.4,
+      "totalPlayHours": 25.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 33.4,
+      "playHoursLast90Days": 25.4,
       "_playDates": {
-        "2026-09-03": 7.95,
         "2026-09-04": 1.4,
         "2026-09-06": 3,
         "2026-09-07": 1.5,
@@ -1344,7 +1332,6 @@
       "playHoursLast30Days": 0,
       "playHoursLast90Days": 1.6,
       "_playDates": {
-        "2026-09-03": 0.1,
         "2026-09-04": 0.05,
         "2026-09-07": 1.5
       }
@@ -1353,13 +1340,12 @@
       "uuid": "",
       "username": "_Teleex_",
       "lastSeen": "2026-11-15T15:45:33.778Z",
-      "totalPlayHours": 45.1,
+      "totalPlayHours": 45,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 10.5,
-      "playHoursLast90Days": 45.1,
+      "playHoursLast90Days": 45,
       "_playDates": {
-        "2026-09-03": 0.1,
         "2026-09-09": 1.5,
         "2026-09-12": 1.5,
         "2026-09-13": 1.5,
@@ -1414,13 +1400,12 @@
       "uuid": "",
       "username": "AVery854",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 141.6,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 138.3,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
-      "playHoursLast30Days": 34.5,
-      "playHoursLast90Days": 141.6,
+      "playHoursLast30Days": 33,
+      "playHoursLast90Days": 138.3,
       "_playDates": {
-        "2026-09-03": 3.25,
         "2026-09-04": 3.2,
         "2026-09-05": 12.118,
         "2026-09-06": 4.5,
@@ -1509,13 +1494,12 @@
       "uuid": "",
       "username": "yKpaJl_AJlmaZZZ",
       "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 84.1,
+      "totalPlayHours": 66.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 6,
       "playHoursLast30Days": 6,
-      "playHoursLast90Days": 84.1,
+      "playHoursLast90Days": 66.5,
       "_playDates": {
-        "2026-09-03": 17.6,
         "2026-09-04": 14.75,
         "2026-09-05": 5.2,
         "2026-09-06": 1.5,
@@ -1586,13 +1570,12 @@
       "uuid": "",
       "username": "Anatolik_stolik",
       "lastSeen": "2026-10-28T09:15:56.189Z",
-      "totalPlayHours": 56.7,
+      "totalPlayHours": 52.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 56.7,
+      "playHoursLast90Days": 52.5,
       "_playDates": {
-        "2026-09-03": 4.2,
         "2026-09-04": 6.45,
         "2026-09-05": 7.05,
         "2026-09-06": 3,
@@ -1621,13 +1604,12 @@
       "uuid": "",
       "username": "Ritoto121",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 157.8,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 152.7,
+      "playHoursToday": 0,
       "playHoursLast7Days": 6,
       "playHoursLast30Days": 10.5,
-      "playHoursLast90Days": 157.8,
+      "playHoursLast90Days": 152.7,
       "_playDates": {
-        "2026-09-03": 5.2,
         "2026-09-04": 5.7,
         "2026-09-05": 8.95,
         "2026-09-06": 4.5,
@@ -1872,13 +1854,12 @@
       "uuid": "",
       "username": "Nero_0f",
       "lastSeen": "2026-11-28T21:30:02.946Z",
-      "totalPlayHours": 12.6,
+      "totalPlayHours": 12.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 12.6,
+      "playHoursLast90Days": 12.2,
       "_playDates": {
-        "2026-09-03": 0.35,
         "2026-09-04": 1.7,
         "2026-09-08": 1.5,
         "2026-10-17": 1.5,
@@ -1962,13 +1943,12 @@
       "uuid": "",
       "username": "Dimamsem",
       "lastSeen": "2026-10-02T15:19:24.992Z",
-      "totalPlayHours": 46.9,
+      "totalPlayHours": 44,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 46.9,
+      "playHoursLast90Days": 44,
       "_playDates": {
-        "2026-09-03": 2.85,
         "2026-09-04": 1.4,
         "2026-09-05": 5.1,
         "2026-09-09": 3,
@@ -2012,13 +1992,12 @@
       "uuid": "",
       "username": "NixOne",
       "lastSeen": "2026-11-30T01:33:17.363Z",
-      "totalPlayHours": 47,
+      "totalPlayHours": 44,
       "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 12,
-      "playHoursLast90Days": 47,
+      "playHoursLast90Days": 44,
       "_playDates": {
-        "2026-09-03": 2.95,
         "2026-09-04": 3.25,
         "2026-09-05": 3.268,
         "2026-09-07": 1.5,
@@ -2070,14 +2049,13 @@
     {
       "uuid": "",
       "username": "vantamax8492",
-      "lastSeen": "2026-11-27T14:39:22.732Z",
-      "totalPlayHours": 57.6,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
-      "playHoursLast30Days": 18,
-      "playHoursLast90Days": 57.6,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 54.2,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 3,
+      "playHoursLast30Days": 19.5,
+      "playHoursLast90Days": 54.2,
       "_playDates": {
-        "2026-09-03": 4.85,
         "2026-09-04": 0.7,
         "2026-09-05": 2.518,
         "2026-09-06": 1.5,
@@ -2103,7 +2081,8 @@
         "2026-11-16": 1.5,
         "2026-11-17": 1.5,
         "2026-11-19": 3,
-        "2026-11-27": 1.5
+        "2026-11-27": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -2132,13 +2111,12 @@
       "uuid": "",
       "username": "FireEatsCake2399",
       "lastSeen": "2026-10-10T17:37:16.897Z",
-      "totalPlayHours": 27,
+      "totalPlayHours": 26.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 27,
+      "playHoursLast90Days": 26.4,
       "_playDates": {
-        "2026-09-03": 0.6,
         "2026-09-05": 5.368,
         "2026-09-12": 3,
         "2026-09-15": 1.5,
@@ -2179,13 +2157,12 @@
       "uuid": "",
       "username": "Bloody_Behelit",
       "lastSeen": "2026-09-28T21:33:17.925Z",
-      "totalPlayHours": 55.5,
+      "totalPlayHours": 41.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 55.5,
+      "playHoursLast90Days": 41.2,
       "_playDates": {
-        "2026-09-03": 14.3,
         "2026-09-04": 9.851,
         "2026-09-05": 2.85,
         "2026-09-06": 1.5,
@@ -2343,13 +2320,12 @@
       "uuid": "",
       "username": "ilya736630",
       "lastSeen": "2026-11-19T08:25:52.683Z",
-      "totalPlayHours": 80.9,
+      "totalPlayHours": 76.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 80.9,
+      "playHoursLast90Days": 76.3,
       "_playDates": {
-        "2026-09-03": 4.6,
         "2026-09-04": 7.75,
         "2026-09-05": 5.568,
         "2026-09-06": 4.5,
@@ -2489,7 +2465,7 @@
       "username": "blinndi228",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 73.8,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 4.5,
       "playHoursLast30Days": 13.5,
       "playHoursLast90Days": 73.8,
@@ -2567,13 +2543,12 @@
       "uuid": "",
       "username": "Broshten",
       "lastSeen": "2026-10-26T12:11:33.147Z",
-      "totalPlayHours": 14.8,
+      "totalPlayHours": 12.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 14.8,
+      "playHoursLast90Days": 12.5,
       "_playDates": {
-        "2026-09-03": 2.3,
         "2026-09-04": 3.95,
         "2026-09-05": 2.55,
         "2026-09-06": 3,
@@ -2693,7 +2668,7 @@
       "username": "Star_Light",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 73.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 7.5,
       "playHoursLast30Days": 7.5,
       "playHoursLast90Days": 73.5,
@@ -2757,13 +2732,12 @@
       "uuid": "",
       "username": "bebr1kkkk",
       "lastSeen": "2026-10-17T18:59:50.608Z",
-      "totalPlayHours": 7.2,
+      "totalPlayHours": 6.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 7.2,
+      "playHoursLast90Days": 6.1,
       "_playDates": {
-        "2026-09-03": 1.05,
         "2026-09-04": 0.1,
         "2026-09-13": 1.5,
         "2026-10-03": 1.5,
@@ -2775,13 +2749,12 @@
       "uuid": "",
       "username": "OmegaTemmie",
       "lastSeen": "2026-11-28T13:50:54.620Z",
-      "totalPlayHours": 57.7,
+      "totalPlayHours": 53.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 9,
-      "playHoursLast90Days": 57.7,
+      "playHoursLast90Days": 53.7,
       "_playDates": {
-        "2026-09-03": 4,
         "2026-09-04": 6.3,
         "2026-09-05": 9.868,
         "2026-09-06": 1.5,
@@ -2834,13 +2807,12 @@
       "uuid": "",
       "username": "MrAce",
       "lastSeen": "2026-11-29T11:26:53.468Z",
-      "totalPlayHours": 97.1,
+      "totalPlayHours": 94.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 4.5,
       "playHoursLast30Days": 19.5,
-      "playHoursLast90Days": 97.1,
+      "playHoursLast90Days": 94.3,
       "_playDates": {
-        "2026-09-03": 2.807,
         "2026-09-04": 11.05,
         "2026-09-05": 11.218,
         "2026-09-06": 3,
@@ -2885,13 +2857,12 @@
       "uuid": "",
       "username": "anonymus",
       "lastSeen": "2026-11-22T15:30:59.757Z",
-      "totalPlayHours": 54.1,
+      "totalPlayHours": 52.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 15,
-      "playHoursLast90Days": 54.1,
+      "playHoursLast90Days": 52.8,
       "_playDates": {
-        "2026-09-03": 1.35,
         "2026-09-04": 1,
         "2026-09-05": 3.8,
         "2026-09-06": 1.5,
@@ -2928,14 +2899,12 @@
       "uuid": "",
       "username": "S1ivki",
       "lastSeen": "2026-09-03T13:12:23.134Z",
-      "totalPlayHours": 0.9,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.9,
-      "_playDates": {
-        "2026-09-03": 0.9
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -2985,13 +2954,12 @@
       "uuid": "",
       "username": "Loska_stolowaya",
       "lastSeen": "2026-11-15T08:07:36.634Z",
-      "totalPlayHours": 54.8,
+      "totalPlayHours": 49,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 54.8,
+      "playHoursLast90Days": 49,
       "_playDates": {
-        "2026-09-03": 5.8,
         "2026-09-04": 5.75,
         "2026-09-05": 8.75,
         "2026-09-06": 3,
@@ -3196,13 +3164,12 @@
       "uuid": "",
       "username": "KORNGOS",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 8.3,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 8.2,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 8.3,
+      "playHoursLast90Days": 8.2,
       "_playDates": {
-        "2026-09-03": 0.1,
         "2026-09-04": 0.55,
         "2026-09-05": 1.6,
         "2026-09-22": 1.5,
@@ -3215,13 +3182,12 @@
       "uuid": "",
       "username": "TurboTaburetka",
       "lastSeen": "2026-09-05T19:17:14.937Z",
-      "totalPlayHours": 1.8,
+      "totalPlayHours": 1.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.8,
+      "playHoursLast90Days": 1.6,
       "_playDates": {
-        "2026-09-03": 0.2,
         "2026-09-04": 0.05,
         "2026-09-05": 1.5
       }
@@ -3427,13 +3393,12 @@
       "uuid": "",
       "username": "CandesFlinn",
       "lastSeen": "2026-11-15T15:45:33.778Z",
-      "totalPlayHours": 18.1,
+      "totalPlayHours": 18,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 18.1,
+      "playHoursLast90Days": 18,
       "_playDates": {
-        "2026-09-03": 0.1,
         "2026-09-14": 3,
         "2026-09-19": 1.5,
         "2026-09-20": 1.5,
@@ -3560,7 +3525,7 @@
       "totalPlayHours": 36,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
-      "playHoursLast30Days": 3,
+      "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 36,
       "_playDates": {
         "2026-09-15": 1.5,
@@ -3642,13 +3607,12 @@
       "uuid": "",
       "username": "YtkaS",
       "lastSeen": "2026-11-01T08:38:41.170Z",
-      "totalPlayHours": 73.8,
+      "totalPlayHours": 63.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 73.8,
+      "playHoursLast90Days": 63.3,
       "_playDates": {
-        "2026-09-03": 10.5,
         "2026-09-04": 10,
         "2026-09-05": 2.25,
         "2026-09-06": 3,
@@ -3724,9 +3688,9 @@
       "username": "pachtey",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 61.5,
-      "playHoursToday": 3,
+      "playHoursToday": 0,
       "playHoursLast7Days": 4.5,
-      "playHoursLast30Days": 9,
+      "playHoursLast30Days": 7.5,
       "playHoursLast90Days": 61.5,
       "_playDates": {
         "2026-09-15": 1.5,
@@ -3783,13 +3747,12 @@
       "uuid": "",
       "username": "Doctor_Noice",
       "lastSeen": "2026-11-17T10:05:53.952Z",
-      "totalPlayHours": 46.7,
+      "totalPlayHours": 42.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 46.7,
+      "playHoursLast90Days": 42.8,
       "_playDates": {
-        "2026-09-03": 3.9,
         "2026-09-04": 8.1,
         "2026-09-05": 0.2,
         "2026-09-07": 1.5,
@@ -3977,13 +3940,12 @@
       "uuid": "",
       "username": "PurpleEnnard",
       "lastSeen": "2026-11-22T15:30:59.757Z",
-      "totalPlayHours": 17.8,
+      "totalPlayHours": 16.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 6,
-      "playHoursLast90Days": 17.8,
+      "playHoursLast90Days": 16.5,
       "_playDates": {
-        "2026-09-03": 1.3,
         "2026-09-23": 1.5,
         "2026-10-30": 1.5,
         "2026-10-31": 3,
@@ -4170,13 +4132,12 @@
       "uuid": "",
       "username": "Claude_Frollo_31",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 48.9,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 47.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 48.9,
+      "playHoursLast90Days": 47.5,
       "_playDates": {
-        "2026-09-03": 1.4,
         "2026-09-04": 4.35,
         "2026-09-05": 5.6,
         "2026-09-06": 4.5,
@@ -4225,13 +4186,12 @@
       "uuid": "",
       "username": "Karle__Karla",
       "lastSeen": "2026-11-04T12:45:03.310Z",
-      "totalPlayHours": 46.9,
+      "totalPlayHours": 45.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 46.9,
+      "playHoursLast90Days": 45.6,
       "_playDates": {
-        "2026-09-03": 1.25,
         "2026-09-04": 0.15,
         "2026-09-05": 1.968,
         "2026-09-06": 1.5,
@@ -4352,13 +4312,12 @@
       "uuid": "",
       "username": "Spra1teee",
       "lastSeen": "2026-09-22T13:52:04.033Z",
-      "totalPlayHours": 26.1,
+      "totalPlayHours": 25,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 26.1,
+      "playHoursLast90Days": 25,
       "_playDates": {
-        "2026-09-03": 1.05,
         "2026-09-04": 5.5,
         "2026-09-05": 4.5,
         "2026-09-06": 1.5,
@@ -4488,13 +4447,12 @@
       "uuid": "",
       "username": "Arbuzik_993",
       "lastSeen": "2026-10-04T12:42:15.128Z",
-      "totalPlayHours": 7.2,
+      "totalPlayHours": 4.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 7.2,
+      "playHoursLast90Days": 4.5,
       "_playDates": {
-        "2026-09-03": 2.7,
         "2026-09-04": 1.4,
         "2026-09-05": 0.1,
         "2026-09-22": 1.5,
@@ -4574,7 +4532,7 @@
       "totalPlayHours": 39.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 6,
-      "playHoursLast30Days": 18,
+      "playHoursLast30Days": 16.5,
       "playHoursLast90Days": 39.6,
       "_playDates": {
         "2026-09-05": 2.118,
@@ -4787,8 +4745,8 @@
       "username": "Remen110",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 12,
-      "playHoursToday": 1.5,
-      "playHoursLast7Days": 3,
+      "playHoursToday": 0,
+      "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 4.5,
       "playHoursLast90Days": 12,
       "_playDates": {
@@ -4840,7 +4798,7 @@
       "totalPlayHours": 7.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
-      "playHoursLast30Days": 1.5,
+      "playHoursLast30Days": 0,
       "playHoursLast90Days": 7.5,
       "_playDates": {
         "2026-09-18": 1.5,
@@ -4909,13 +4867,12 @@
       "uuid": "",
       "username": "Valya_g",
       "lastSeen": "2026-10-28T09:15:56.189Z",
-      "totalPlayHours": 35.3,
+      "totalPlayHours": 31.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 35.3,
+      "playHoursLast90Days": 31.5,
       "_playDates": {
-        "2026-09-03": 3.75,
         "2026-09-06": 1.5,
         "2026-09-10": 1.5,
         "2026-09-11": 1.5,
@@ -4942,14 +4899,13 @@
     {
       "uuid": "",
       "username": "DenisAndSergey",
-      "lastSeen": "2026-11-29T02:33:58.807Z",
-      "totalPlayHours": 23.8,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 24.4,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 3,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 23.8,
+      "playHoursLast90Days": 24.4,
       "_playDates": {
-        "2026-09-03": 0.85,
         "2026-09-04": 1.9,
         "2026-09-11": 1.5,
         "2026-09-15": 1.5,
@@ -4964,7 +4920,8 @@
         "2026-10-25": 1.5,
         "2026-11-02": 1.5,
         "2026-11-11": 1.5,
-        "2026-11-29": 1.5
+        "2026-11-29": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -5004,13 +4961,12 @@
       "uuid": "",
       "username": "oleg_212",
       "lastSeen": "2026-11-26T13:30:07.364Z",
-      "totalPlayHours": 43.2,
+      "totalPlayHours": 38,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 43.2,
+      "playHoursLast90Days": 38,
       "_playDates": {
-        "2026-09-03": 5.2,
         "2026-09-04": 4.4,
         "2026-09-05": 0.55,
         "2026-09-11": 1.5,
@@ -5128,13 +5084,12 @@
       "uuid": "",
       "username": "Zavodchanin",
       "lastSeen": "2026-09-05T04:34:22.942Z",
-      "totalPlayHours": 0.9,
+      "totalPlayHours": 0.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.9,
+      "playHoursLast90Days": 0.5,
       "_playDates": {
-        "2026-09-03": 0.45,
         "2026-09-04": 0.25,
         "2026-09-05": 0.2
       }
@@ -5246,13 +5201,12 @@
       "uuid": "",
       "username": "Kultiim",
       "lastSeen": "2026-09-06T14:18:19.214Z",
-      "totalPlayHours": 7,
+      "totalPlayHours": 5.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 7,
+      "playHoursLast90Days": 5.1,
       "_playDates": {
-        "2026-09-03": 1.95,
         "2026-09-04": 2.1,
         "2026-09-06": 3
       }
@@ -5445,7 +5399,7 @@
       "username": "AlexMiro2011",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 28.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 4.5,
       "playHoursLast90Days": 28.5,
@@ -6025,13 +5979,12 @@
       "uuid": "",
       "username": "popovich4441",
       "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 57.6,
+      "totalPlayHours": 53.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 13.5,
-      "playHoursLast90Days": 57.6,
+      "playHoursLast90Days": 53.3,
       "_playDates": {
-        "2026-09-03": 4.4,
         "2026-09-05": 5.25,
         "2026-09-07": 1.5,
         "2026-09-09": 1.5,
@@ -6225,13 +6178,12 @@
       "uuid": "",
       "username": "F0restF0x",
       "lastSeen": "2026-11-23T10:15:27.140Z",
-      "totalPlayHours": 22.6,
+      "totalPlayHours": 22.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 22.6,
+      "playHoursLast90Days": 22.5,
       "_playDates": {
-        "2026-09-03": 0.15,
         "2026-09-11": 1.5,
         "2026-10-06": 1.5,
         "2026-10-07": 1.5,
@@ -6488,13 +6440,12 @@
       "uuid": "",
       "username": "rubarsik",
       "lastSeen": "2026-10-24T13:27:25.154Z",
-      "totalPlayHours": 88.6,
+      "totalPlayHours": 88.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 88.6,
+      "playHoursLast90Days": 88.4,
       "_playDates": {
-        "2026-09-03": 0.2,
         "2026-09-04": 11.85,
         "2026-09-05": 13.518,
         "2026-09-06": 3,
@@ -6531,7 +6482,7 @@
       "username": "blb7778xd",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 10.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 3,
       "playHoursLast90Days": 10.5,
@@ -6604,13 +6555,12 @@
       "uuid": "",
       "username": "Kset_IK",
       "lastSeen": "2026-09-11T12:33:33.768Z",
-      "totalPlayHours": 5.3,
+      "totalPlayHours": 5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 5.3,
+      "playHoursLast90Days": 5,
       "_playDates": {
-        "2026-09-03": 0.3,
         "2026-09-04": 0.4,
         "2026-09-05": 1.65,
         "2026-09-09": 1.5,
@@ -6621,13 +6571,12 @@
       "uuid": "",
       "username": "Medvisha",
       "lastSeen": "2026-09-04T15:20:36.002Z",
-      "totalPlayHours": 1.8,
+      "totalPlayHours": 0.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.8,
+      "playHoursLast90Days": 0.7,
       "_playDates": {
-        "2026-09-03": 1.1,
         "2026-09-04": 0.65
       }
     },
@@ -6813,13 +6762,12 @@
       "uuid": "",
       "username": "Kulebyaka_77",
       "lastSeen": "2026-11-25T12:03:39.957Z",
-      "totalPlayHours": 96.8,
+      "totalPlayHours": 94.6,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 12,
-      "playHoursLast90Days": 96.8,
+      "playHoursLast90Days": 94.6,
       "_playDates": {
-        "2026-09-03": 2.2,
         "2026-09-04": 1.25,
         "2026-09-05": 4.85,
         "2026-09-09": 3,
@@ -6877,13 +6825,12 @@
       "uuid": "",
       "username": "Koich_Vadim",
       "lastSeen": "2026-10-04T12:42:15.128Z",
-      "totalPlayHours": 17.8,
+      "totalPlayHours": 12.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 17.8,
+      "playHoursLast90Days": 12.4,
       "_playDates": {
-        "2026-09-03": 5.35,
         "2026-09-04": 6.4,
         "2026-09-05": 1.5,
         "2026-09-07": 1.5,
@@ -7170,13 +7117,12 @@
       "uuid": "",
       "username": "dekty_",
       "lastSeen": "2026-10-30T13:17:05.522Z",
-      "totalPlayHours": 14.7,
+      "totalPlayHours": 10.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 14.7,
+      "playHoursLast90Days": 10.5,
       "_playDates": {
-        "2026-09-03": 4.15,
         "2026-09-04": 1.5,
         "2026-09-15": 1.5,
         "2026-09-23": 1.5,
@@ -7348,13 +7294,12 @@
       "uuid": "",
       "username": "FroggyBobaFrog",
       "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 79.5,
+      "totalPlayHours": 73.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 16.5,
-      "playHoursLast90Days": 79.5,
+      "playHoursLast90Days": 73.8,
       "_playDates": {
-        "2026-09-03": 5.7,
         "2026-09-04": 1.4,
         "2026-09-05": 4.9,
         "2026-09-06": 1.5,
@@ -7401,13 +7346,12 @@
       "uuid": "",
       "username": "Hryaks_424",
       "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 73.5,
+      "totalPlayHours": 67.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 15,
-      "playHoursLast90Days": 73.5,
+      "playHoursLast90Days": 67.8,
       "_playDates": {
-        "2026-09-03": 5.65,
         "2026-09-04": 1.45,
         "2026-09-05": 4.85,
         "2026-09-06": 1.5,
@@ -7486,13 +7430,12 @@
       "uuid": "",
       "username": "wrp_1226",
       "lastSeen": "2026-11-01T08:38:41.170Z",
-      "totalPlayHours": 15.4,
+      "totalPlayHours": 11,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 15.4,
+      "playHoursLast90Days": 11,
       "_playDates": {
-        "2026-09-03": 4.4,
         "2026-09-04": 1.75,
         "2026-09-05": 3.218,
         "2026-09-11": 1.5,
@@ -7505,13 +7448,12 @@
       "uuid": "",
       "username": "Building_Tea",
       "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 70.6,
+      "totalPlayHours": 68.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 7.5,
-      "playHoursLast90Days": 70.6,
+      "playHoursLast90Days": 68.8,
       "_playDates": {
-        "2026-09-03": 1.75,
         "2026-09-04": 2.85,
         "2026-09-06": 3,
         "2026-09-09": 1.5,
@@ -7595,13 +7537,12 @@
       "uuid": "",
       "username": "Neenaz",
       "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 25.1,
+      "totalPlayHours": 24.9,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 25.1,
+      "playHoursLast90Days": 24.9,
       "_playDates": {
-        "2026-09-03": 0.25,
         "2026-09-04": 0.9,
         "2026-09-06": 3,
         "2026-09-07": 1.5,
@@ -7712,7 +7653,7 @@
       "username": "MrBan24",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 61.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 7.5,
       "playHoursLast30Days": 13.5,
       "playHoursLast90Days": 61.5,
@@ -7752,12 +7693,12 @@
     {
       "uuid": "",
       "username": "Lagushatnik",
-      "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 36,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 3,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 37.5,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 4.5,
       "playHoursLast30Days": 16.5,
-      "playHoursLast90Days": 36,
+      "playHoursLast90Days": 37.5,
       "_playDates": {
         "2026-09-17": 1.5,
         "2026-10-10": 1.5,
@@ -7779,20 +7720,20 @@
         "2026-11-19": 1.5,
         "2026-11-22": 1.5,
         "2026-11-28": 1.5,
-        "2026-11-29": 1.5
+        "2026-11-29": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
       "uuid": "",
       "username": "MEDWED",
       "lastSeen": "2026-11-21T12:03:00.485Z",
-      "totalPlayHours": 26.8,
+      "totalPlayHours": 26,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 26.8,
+      "playHoursLast90Days": 26,
       "_playDates": {
-        "2026-09-03": 0.8,
         "2026-09-04": 0.65,
         "2026-09-05": 1.35,
         "2026-09-06": 1.5,
@@ -7991,13 +7932,12 @@
       "uuid": "",
       "username": "KungfuEpt",
       "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 42.2,
+      "totalPlayHours": 35.9,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 42.2,
+      "playHoursLast90Days": 35.9,
       "_playDates": {
-        "2026-09-03": 6.3,
         "2026-09-04": 1.4,
         "2026-09-05": 4.5,
         "2026-09-08": 1.5,
@@ -8093,13 +8033,12 @@
       "uuid": "",
       "username": "Zahar_neon",
       "lastSeen": "2026-11-25T12:03:39.957Z",
-      "totalPlayHours": 17.4,
+      "totalPlayHours": 17,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 17.4,
+      "playHoursLast90Days": 17,
       "_playDates": {
-        "2026-09-03": 0.45,
         "2026-09-04": 2,
         "2026-09-09": 1.5,
         "2026-09-12": 1.5,
@@ -8287,13 +8226,12 @@
       "uuid": "",
       "username": "Leva",
       "lastSeen": "2026-09-30T15:34:29.865Z",
-      "totalPlayHours": 23.4,
+      "totalPlayHours": 21.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 23.4,
+      "playHoursLast90Days": 21.8,
       "_playDates": {
-        "2026-09-03": 1.6,
         "2026-09-04": 4.95,
         "2026-09-05": 1.85,
         "2026-09-07": 1.5,
@@ -8804,13 +8742,12 @@
       "uuid": "",
       "username": "vladivir228",
       "lastSeen": "2026-11-21T19:37:23.984Z",
-      "totalPlayHours": 48.8,
+      "totalPlayHours": 47.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 48.8,
+      "playHoursLast90Days": 47.3,
       "_playDates": {
-        "2026-09-03": 1.5,
         "2026-09-04": 1.7,
         "2026-09-05": 0.55,
         "2026-09-06": 1.5,
@@ -9231,13 +9168,12 @@
       "uuid": "",
       "username": "ING367",
       "lastSeen": "2026-09-24T13:40:51.324Z",
-      "totalPlayHours": 10.8,
+      "totalPlayHours": 9.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 10.8,
+      "playHoursLast90Days": 9.1,
       "_playDates": {
-        "2026-09-03": 1.75,
         "2026-09-04": 2.95,
         "2026-09-05": 0.1,
         "2026-09-17": 1.5,
@@ -9382,13 +9318,12 @@
       "uuid": "",
       "username": "stevekek2011",
       "lastSeen": "2026-11-29T11:26:53.468Z",
-      "totalPlayHours": 107,
+      "totalPlayHours": 100.2,
       "playHoursToday": 0,
-      "playHoursLast7Days": 3,
+      "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 18,
-      "playHoursLast90Days": 107,
+      "playHoursLast90Days": 100.2,
       "_playDates": {
-        "2026-09-03": 6.9,
         "2026-09-04": 4.6,
         "2026-09-05": 7.05,
         "2026-09-06": 1.5,
@@ -9602,13 +9537,12 @@
       "uuid": "",
       "username": "Render",
       "lastSeen": "2026-09-22T17:54:01.693Z",
-      "totalPlayHours": 13.6,
+      "totalPlayHours": 10.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 13.6,
+      "playHoursLast90Days": 10.7,
       "_playDates": {
-        "2026-09-03": 2.9,
         "2026-09-04": 3.1,
         "2026-09-05": 0.05,
         "2026-09-06": 3,
@@ -9996,13 +9930,12 @@
       "uuid": "",
       "username": "hulk234",
       "lastSeen": "2026-11-30T23:58:08.021Z",
-      "totalPlayHours": 190.6,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 188.6,
+      "playHoursToday": 0,
       "playHoursLast7Days": 7.5,
-      "playHoursLast30Days": 34.5,
-      "playHoursLast90Days": 190.6,
+      "playHoursLast30Days": 33,
+      "playHoursLast90Days": 188.6,
       "_playDates": {
-        "2026-09-03": 2,
         "2026-09-04": 4.1,
         "2026-09-05": 3,
         "2026-09-06": 3,
@@ -10068,13 +10001,12 @@
       "uuid": "",
       "username": "heefa777",
       "lastSeen": "2026-11-22T07:13:11.878Z",
-      "totalPlayHours": 85.2,
+      "totalPlayHours": 81.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 16.5,
-      "playHoursLast90Days": 85.2,
+      "playHoursLast90Days": 81.8,
       "_playDates": {
-        "2026-09-03": 3.35,
         "2026-09-04": 0.8,
         "2026-09-09": 3,
         "2026-09-10": 1.5,
@@ -10353,13 +10285,12 @@
       "uuid": "",
       "username": "smalfis",
       "lastSeen": "2026-11-18T09:41:06.110Z",
-      "totalPlayHours": 26.4,
+      "totalPlayHours": 24.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 26.4,
+      "playHoursLast90Days": 24.3,
       "_playDates": {
-        "2026-09-03": 2.1,
         "2026-09-04": 5.5,
         "2026-09-05": 6.818,
         "2026-09-12": 3,
@@ -10614,13 +10545,12 @@
       "uuid": "",
       "username": "Howol",
       "lastSeen": "2026-10-18T18:14:26.902Z",
-      "totalPlayHours": 27.2,
+      "totalPlayHours": 22.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 27.2,
+      "playHoursLast90Days": 22.3,
       "_playDates": {
-        "2026-09-03": 4.9,
         "2026-09-04": 2,
         "2026-09-05": 2.318,
         "2026-09-06": 1.5,
@@ -10776,7 +10706,7 @@
       "lastSeen": "2026-11-25T12:03:39.957Z",
       "totalPlayHours": 29.4,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 9,
       "playHoursLast90Days": 29.4,
       "_playDates": {
@@ -11070,7 +11000,7 @@
       "totalPlayHours": 12,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
-      "playHoursLast30Days": 7.5,
+      "playHoursLast30Days": 6,
       "playHoursLast90Days": 12,
       "_playDates": {
         "2026-10-30": 1.5,
@@ -11119,13 +11049,12 @@
       "uuid": "",
       "username": "228pavuk228",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 143.6,
-      "playHoursToday": 1.5,
-      "playHoursLast7Days": 6,
+      "totalPlayHours": 140.7,
+      "playHoursToday": 0,
+      "playHoursLast7Days": 4.5,
       "playHoursLast30Days": 16.5,
-      "playHoursLast90Days": 143.6,
+      "playHoursLast90Days": 140.7,
       "_playDates": {
-        "2026-09-03": 2.9,
         "2026-09-04": 15.5,
         "2026-09-05": 12.668,
         "2026-09-06": 3,
@@ -11178,13 +11107,12 @@
       "uuid": "",
       "username": "SleepIsLife",
       "lastSeen": "2026-11-15T15:45:33.778Z",
-      "totalPlayHours": 66.6,
+      "totalPlayHours": 59,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 66.6,
+      "playHoursLast90Days": 59,
       "_playDates": {
-        "2026-09-03": 7.6,
         "2026-09-04": 5.85,
         "2026-09-05": 6.618,
         "2026-09-06": 3,
@@ -11683,13 +11611,12 @@
       "uuid": "",
       "username": "sonic_sas0",
       "lastSeen": "2026-09-19T11:18:53.377Z",
-      "totalPlayHours": 24.6,
+      "totalPlayHours": 21.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 24.6,
+      "playHoursLast90Days": 21.7,
       "_playDates": {
-        "2026-09-03": 2.95,
         "2026-09-04": 4.7,
         "2026-09-05": 2,
         "2026-09-06": 1.5,
@@ -11724,13 +11651,12 @@
       "uuid": "",
       "username": "MrDuckFFF",
       "lastSeen": "2026-09-05T13:40:33.001Z",
-      "totalPlayHours": 5.1,
+      "totalPlayHours": 4.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 5.1,
+      "playHoursLast90Days": 4.6,
       "_playDates": {
-        "2026-09-03": 0.5,
         "2026-09-04": 2.1,
         "2026-09-05": 2.518
       }
@@ -12178,14 +12104,13 @@
     {
       "uuid": "",
       "username": "Dimasrodev",
-      "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 77.6,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 75.7,
       "playHoursToday": 1.5,
-      "playHoursLast7Days": 3,
-      "playHoursLast30Days": 9,
-      "playHoursLast90Days": 77.6,
+      "playHoursLast7Days": 4.5,
+      "playHoursLast30Days": 10.5,
+      "playHoursLast90Days": 75.7,
       "_playDates": {
-        "2026-09-03": 3.4,
         "2026-09-04": 4.3,
         "2026-09-05": 0.9,
         "2026-09-06": 1.5,
@@ -12222,7 +12147,8 @@
         "2026-11-11": 1.5,
         "2026-11-17": 1.5,
         "2026-11-29": 1.5,
-        "2026-12-01": 1.5
+        "2026-12-01": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -12273,13 +12199,12 @@
       "uuid": "",
       "username": "Bogdan_2015",
       "lastSeen": "2026-09-04T05:56:22.815Z",
-      "totalPlayHours": 1.2,
+      "totalPlayHours": 0.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.2,
+      "playHoursLast90Days": 0.1,
       "_playDates": {
-        "2026-09-03": 1.057,
         "2026-09-04": 0.1
       }
     },
@@ -12709,7 +12634,6 @@
       "playHoursLast30Days": 13.5,
       "playHoursLast90Days": 59,
       "_playDates": {
-        "2026-09-03": 0.05,
         "2026-09-04": 1.95,
         "2026-09-05": 3,
         "2026-09-06": 3,
@@ -12989,13 +12913,12 @@
       "uuid": "",
       "username": "Tanjio46",
       "lastSeen": "2026-11-14T16:49:29.129Z",
-      "totalPlayHours": 33.3,
+      "totalPlayHours": 29,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 33.3,
+      "playHoursLast90Days": 29,
       "_playDates": {
-        "2026-09-03": 4.25,
         "2026-09-04": 5,
         "2026-09-05": 7.518,
         "2026-09-06": 1.5,
@@ -13547,13 +13470,12 @@
       "uuid": "",
       "username": "faral7",
       "lastSeen": "2026-11-14T16:49:29.129Z",
-      "totalPlayHours": 76.3,
+      "totalPlayHours": 68.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 76.3,
+      "playHoursLast90Days": 68.5,
       "_playDates": {
-        "2026-09-03": 7.7,
         "2026-09-04": 11.75,
         "2026-09-05": 14.8,
         "2026-09-06": 6,
@@ -14946,13 +14868,12 @@
       "uuid": "",
       "username": "BOBANNAMBABAN",
       "lastSeen": "2026-09-17T10:14:21.633Z",
-      "totalPlayHours": 6,
+      "totalPlayHours": 3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 6,
+      "playHoursLast90Days": 3,
       "_playDates": {
-        "2026-09-03": 2.95,
         "2026-09-13": 1.5,
         "2026-09-17": 1.5
       }
@@ -15060,14 +14981,12 @@
       "uuid": "",
       "username": "Medwisha",
       "lastSeen": "2026-09-03T13:18:25.627Z",
-      "totalPlayHours": 0.2,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.2,
-      "_playDates": {
-        "2026-09-03": 0.2
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -15567,14 +15486,13 @@
     {
       "uuid": "",
       "username": "Shaverman",
-      "lastSeen": "2026-11-28T13:50:54.620Z",
-      "totalPlayHours": 68.3,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
-      "playHoursLast30Days": 12,
-      "playHoursLast90Days": 68.3,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 62,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 3,
+      "playHoursLast30Days": 13.5,
+      "playHoursLast90Days": 62,
       "_playDates": {
-        "2026-09-03": 7.8,
         "2026-09-04": 6.55,
         "2026-09-05": 4.45,
         "2026-09-09": 1.5,
@@ -15606,7 +15524,8 @@
         "2026-11-14": 1.5,
         "2026-11-15": 1.5,
         "2026-11-16": 1.5,
-        "2026-11-28": 1.5
+        "2026-11-28": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -15907,14 +15826,12 @@
       "uuid": "",
       "username": "skebob_dota2",
       "lastSeen": "2026-09-03T14:28:30.324Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.15
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -16304,14 +16221,12 @@
       "uuid": "",
       "username": "Drozd3623",
       "lastSeen": "2026-09-03T16:58:29.109Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.1
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -16453,13 +16368,12 @@
       "uuid": "",
       "username": "MaminKladMen",
       "lastSeen": "2026-10-31T19:03:17.859Z",
-      "totalPlayHours": 59.1,
+      "totalPlayHours": 55.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 59.1,
+      "playHoursLast90Days": 55.5,
       "_playDates": {
-        "2026-09-03": 3.55,
         "2026-09-04": 5.85,
         "2026-09-05": 6.168,
         "2026-09-08": 1.5,
@@ -16860,13 +16774,12 @@
       "uuid": "",
       "username": "sirnicheck",
       "lastSeen": "2026-09-27T15:44:13.863Z",
-      "totalPlayHours": 43.9,
+      "totalPlayHours": 41.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 43.9,
+      "playHoursLast90Days": 41.8,
       "_playDates": {
-        "2026-09-03": 2.1,
         "2026-09-04": 7.9,
         "2026-09-05": 6.85,
         "2026-09-06": 1.5,
@@ -18635,13 +18548,12 @@
       "uuid": "",
       "username": "holohan",
       "lastSeen": "2026-10-21T09:31:33.966Z",
-      "totalPlayHours": 49.7,
+      "totalPlayHours": 46.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 49.7,
+      "playHoursLast90Days": 46.8,
       "_playDates": {
-        "2026-09-03": 2.9,
         "2026-09-04": 4.35,
         "2026-09-05": 10.918,
         "2026-09-06": 3,
@@ -19016,13 +18928,12 @@
       "uuid": "",
       "username": "Gilop0lkGD",
       "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 28.8,
+      "totalPlayHours": 27.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 4.5,
       "playHoursLast30Days": 12,
-      "playHoursLast90Days": 28.8,
+      "playHoursLast90Days": 27.1,
       "_playDates": {
-        "2026-09-03": 1.65,
         "2026-09-04": 0.1,
         "2026-09-27": 1.5,
         "2026-09-29": 3,
@@ -19064,14 +18975,12 @@
       "uuid": "",
       "username": "odinockiy_voin",
       "lastSeen": "2026-09-03T14:04:31.512Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.05
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -19673,13 +19582,12 @@
       "uuid": "",
       "username": "_Admi_",
       "lastSeen": "2026-09-04T15:42:24.803Z",
-      "totalPlayHours": 2,
+      "totalPlayHours": 0.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 2,
+      "playHoursLast90Days": 0.1,
       "_playDates": {
-        "2026-09-03": 1.9,
         "2026-09-04": 0.1
       }
     },
@@ -21185,12 +21093,12 @@
     {
       "uuid": "",
       "username": "Ybivaka1007",
-      "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 57.9,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 3,
-      "playHoursLast30Days": 19.5,
-      "playHoursLast90Days": 57.9,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 59.4,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 4.5,
+      "playHoursLast30Days": 21,
+      "playHoursLast90Days": 59.4,
       "_playDates": {
         "2026-09-04": 3.7,
         "2026-09-05": 4.668,
@@ -21219,7 +21127,8 @@
         "2026-11-20": 1.5,
         "2026-11-21": 1.5,
         "2026-11-22": 1.5,
-        "2026-11-29": 3
+        "2026-11-29": 3,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -21681,14 +21590,12 @@
       "uuid": "",
       "username": "Key4sh",
       "lastSeen": "2026-09-03T14:18:30.311Z",
-      "totalPlayHours": 2.6,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 2.6,
-      "_playDates": {
-        "2026-09-03": 2.6
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -21718,13 +21625,12 @@
       "uuid": "",
       "username": "1gggtgf_",
       "lastSeen": "2026-09-06T14:18:19.214Z",
-      "totalPlayHours": 9.1,
+      "totalPlayHours": 7.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 9.1,
+      "playHoursLast90Days": 7.6,
       "_playDates": {
-        "2026-09-03": 1.507,
         "2026-09-04": 6.1,
         "2026-09-06": 1.5
       }
@@ -21732,14 +21638,13 @@
     {
       "uuid": "",
       "username": "Tankman2007",
-      "lastSeen": "2026-11-20T07:36:20.073Z",
-      "totalPlayHours": 110.7,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 0,
-      "playHoursLast30Days": 7.5,
-      "playHoursLast90Days": 110.7,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 95.7,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 1.5,
+      "playHoursLast30Days": 9,
+      "playHoursLast90Days": 95.7,
       "_playDates": {
-        "2026-09-03": 16.55,
         "2026-09-04": 14.35,
         "2026-09-05": 9.318,
         "2026-09-07": 1.5,
@@ -21769,7 +21674,8 @@
         "2026-11-13": 1.5,
         "2026-11-14": 1.5,
         "2026-11-15": 1.5,
-        "2026-11-20": 1.5
+        "2026-11-20": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -21831,13 +21737,12 @@
       "uuid": "",
       "username": "Gtime6617",
       "lastSeen": "2026-11-14T10:46:28.407Z",
-      "totalPlayHours": 4.7,
+      "totalPlayHours": 4.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 4.7,
+      "playHoursLast90Days": 4.5,
       "_playDates": {
-        "2026-09-03": 0.15,
         "2026-10-17": 1.5,
         "2026-10-28": 1.5,
         "2026-11-14": 1.5
@@ -22287,7 +22192,7 @@
       "username": "Tringer225",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 54,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 12,
       "playHoursLast90Days": 54,
@@ -23962,13 +23867,12 @@
       "uuid": "",
       "username": "chaoticheavy",
       "lastSeen": "2026-11-01T08:38:41.170Z",
-      "totalPlayHours": 105.8,
+      "totalPlayHours": 98.9,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 105.8,
+      "playHoursLast90Days": 98.9,
       "_playDates": {
-        "2026-09-03": 6.95,
         "2026-09-04": 5.55,
         "2026-09-05": 3.35,
         "2026-09-06": 6,
@@ -24283,13 +24187,12 @@
       "uuid": "",
       "username": "natkin13s",
       "lastSeen": "2026-11-22T15:30:59.757Z",
-      "totalPlayHours": 17.6,
+      "totalPlayHours": 16.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 17.6,
+      "playHoursLast90Days": 16.1,
       "_playDates": {
-        "2026-09-03": 1.5,
         "2026-09-04": 6.5,
         "2026-09-05": 2.15,
         "2026-09-06": 1.5,
@@ -24823,14 +24726,12 @@
       "uuid": "",
       "username": "vilko229",
       "lastSeen": "2026-09-02T22:00:57.369Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.15
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -24869,13 +24770,12 @@
       "uuid": "",
       "username": "CopperDragonLord",
       "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 184.6,
+      "totalPlayHours": 176.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 6,
-      "playHoursLast30Days": 42,
-      "playHoursLast90Days": 184.6,
+      "playHoursLast30Days": 40.5,
+      "playHoursLast90Days": 176.6,
       "_playDates": {
-        "2026-09-03": 8.05,
         "2026-09-04": 7.6,
         "2026-09-05": 9.95,
         "2026-09-06": 3,
@@ -25757,14 +25657,12 @@
       "uuid": "",
       "username": "S1f0keD",
       "lastSeen": "2026-09-03T13:50:33.175Z",
-      "totalPlayHours": 0.5,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.5,
-      "_playDates": {
-        "2026-09-03": 0.5
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -26399,13 +26297,12 @@
       "uuid": "",
       "username": "0rph3uz",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 5.8,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 4,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 5.8,
+      "playHoursLast90Days": 4,
       "_playDates": {
-        "2026-09-03": 1.75,
         "2026-09-04": 0.65,
         "2026-09-05": 0.35,
         "2026-11-30": 1.5,
@@ -26438,13 +26335,12 @@
       "uuid": "",
       "username": "gribock_21",
       "lastSeen": "2026-10-31T14:38:33.923Z",
-      "totalPlayHours": 124.1,
+      "totalPlayHours": 118.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 124.1,
+      "playHoursLast90Days": 118.6,
       "_playDates": {
-        "2026-09-03": 5.55,
         "2026-09-04": 12.4,
         "2026-09-05": 7.168,
         "2026-09-06": 3,
@@ -26863,13 +26759,12 @@
       "uuid": "",
       "username": "Methranome",
       "lastSeen": "2026-11-22T00:03:31.437Z",
-      "totalPlayHours": 23.2,
+      "totalPlayHours": 20.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 9,
-      "playHoursLast90Days": 23.2,
+      "playHoursLast90Days": 20.8,
       "_playDates": {
-        "2026-09-03": 2.35,
         "2026-09-04": 4.302,
         "2026-09-11": 1.5,
         "2026-09-12": 3,
@@ -27117,13 +27012,12 @@
       "uuid": "",
       "username": "SLime",
       "lastSeen": "2026-10-19T12:00:47.893Z",
-      "totalPlayHours": 18,
+      "totalPlayHours": 16.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 18,
+      "playHoursLast90Days": 16.5,
       "_playDates": {
-        "2026-09-03": 1.5,
         "2026-09-19": 1.5,
         "2026-09-20": 1.5,
         "2026-09-22": 1.5,
@@ -27152,13 +27046,12 @@
       "uuid": "",
       "username": "IAM",
       "lastSeen": "2026-10-19T12:00:47.893Z",
-      "totalPlayHours": 18,
+      "totalPlayHours": 16.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 18,
+      "playHoursLast90Days": 16.5,
       "_playDates": {
-        "2026-09-03": 1.5,
         "2026-09-19": 1.5,
         "2026-09-20": 1.5,
         "2026-09-22": 1.5,
@@ -27400,13 +27293,12 @@
       "uuid": "",
       "username": "3n1ty",
       "lastSeen": "2026-10-23T18:35:22.163Z",
-      "totalPlayHours": 38.1,
+      "totalPlayHours": 38,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 38.1,
+      "playHoursLast90Days": 38,
       "_playDates": {
-        "2026-09-03": 0.1,
         "2026-09-04": 0.25,
         "2026-09-05": 0.25,
         "2026-09-19": 3,
@@ -29299,13 +29191,12 @@
       "uuid": "",
       "username": "ILHOISE",
       "lastSeen": "2026-11-24T06:14:08.207Z",
-      "totalPlayHours": 24.6,
+      "totalPlayHours": 21.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 6,
-      "playHoursLast90Days": 24.6,
+      "playHoursLast90Days": 21.3,
       "_playDates": {
-        "2026-09-03": 3.3,
         "2026-09-04": 2.8,
         "2026-09-05": 9.518,
         "2026-09-06": 1.5,
@@ -29353,13 +29244,12 @@
       "uuid": "",
       "username": "KORTOHELL",
       "lastSeen": "2026-10-25T09:16:15.634Z",
-      "totalPlayHours": 36.5,
+      "totalPlayHours": 35.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 36.5,
+      "playHoursLast90Days": 35.8,
       "_playDates": {
-        "2026-09-03": 0.75,
         "2026-09-04": 2.65,
         "2026-09-05": 3.15,
         "2026-09-09": 1.5,
@@ -29868,13 +29758,12 @@
       "uuid": "",
       "username": "wipyciqgaz",
       "lastSeen": "2026-11-27T04:44:29.301Z",
-      "totalPlayHours": 39,
+      "totalPlayHours": 36,
       "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 4.5,
-      "playHoursLast90Days": 39,
+      "playHoursLast90Days": 36,
       "_playDates": {
-        "2026-09-03": 3,
         "2026-09-04": 6.1,
         "2026-09-05": 4.4,
         "2026-09-08": 1.5,
@@ -29976,13 +29865,12 @@
       "uuid": "",
       "username": "KrisDeltarune",
       "lastSeen": "2026-09-17T15:10:04.131Z",
-      "totalPlayHours": 8.3,
+      "totalPlayHours": 5.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 8.3,
+      "playHoursLast90Days": 5.8,
       "_playDates": {
-        "2026-09-03": 2.5,
         "2026-09-04": 2.5,
         "2026-09-05": 1.85,
         "2026-09-17": 1.5
@@ -31461,13 +31349,12 @@
       "uuid": "",
       "username": "sunraider006",
       "lastSeen": "2026-09-08T17:10:23.971Z",
-      "totalPlayHours": 3.8,
+      "totalPlayHours": 3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 3.8,
+      "playHoursLast90Days": 3,
       "_playDates": {
-        "2026-09-03": 0.75,
         "2026-09-06": 1.5,
         "2026-09-08": 1.5
       }
@@ -31663,13 +31550,12 @@
       "uuid": "",
       "username": "Stalvorstyak15u",
       "lastSeen": "2026-11-04T12:45:03.310Z",
-      "totalPlayHours": 46.6,
+      "totalPlayHours": 44.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 46.6,
+      "playHoursLast90Days": 44.4,
       "_playDates": {
-        "2026-09-03": 2.2,
         "2026-09-05": 2.418,
         "2026-09-06": 1.5,
         "2026-09-07": 1.5,
@@ -31981,13 +31867,12 @@
       "uuid": "",
       "username": "Gre",
       "lastSeen": "2026-09-17T15:10:04.131Z",
-      "totalPlayHours": 3.1,
+      "totalPlayHours": 3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 3.1,
+      "playHoursLast90Days": 3,
       "_playDates": {
-        "2026-09-03": 0.15,
         "2026-09-05": 1.5,
         "2026-09-17": 1.5
       }
@@ -32427,14 +32312,12 @@
       "uuid": "",
       "username": "bananchikus",
       "lastSeen": "2026-09-03T17:32:24.707Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.35
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -32662,14 +32545,12 @@
       "uuid": "",
       "username": "ELECTROBLADE714",
       "lastSeen": "2026-09-03T17:42:24.524Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.25
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -32923,13 +32804,12 @@
       "uuid": "",
       "username": "alex_XT8_tea45",
       "lastSeen": "2026-09-22T17:54:01.693Z",
-      "totalPlayHours": 22.6,
+      "totalPlayHours": 20.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 22.6,
+      "playHoursLast90Days": 20.6,
       "_playDates": {
-        "2026-09-03": 2,
         "2026-09-04": 5.85,
         "2026-09-05": 2.8,
         "2026-09-06": 1.5,
@@ -33545,13 +33425,12 @@
       "uuid": "",
       "username": "cbey_kamar",
       "lastSeen": "2026-09-05T21:28:17.627Z",
-      "totalPlayHours": 15.1,
+      "totalPlayHours": 12.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 15.1,
+      "playHoursLast90Days": 12.7,
       "_playDates": {
-        "2026-09-03": 2.45,
         "2026-09-04": 10.803,
         "2026-09-05": 0.35,
         "2026-09-06": 1.5
@@ -34612,13 +34491,12 @@
       "uuid": "",
       "username": "Toothed_devil",
       "lastSeen": "2026-09-10T12:40:30.377Z",
-      "totalPlayHours": 10.1,
+      "totalPlayHours": 7.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 10.1,
+      "playHoursLast90Days": 7.2,
       "_playDates": {
-        "2026-09-03": 2.9,
         "2026-09-04": 4.2,
         "2026-09-05": 1.5,
         "2026-09-10": 1.5
@@ -34716,13 +34594,12 @@
       "uuid": "",
       "username": "PavelUral",
       "lastSeen": "2026-11-22T15:30:59.757Z",
-      "totalPlayHours": 19.2,
+      "totalPlayHours": 14.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 19.2,
+      "playHoursLast90Days": 14.2,
       "_playDates": {
-        "2026-09-03": 5,
         "2026-09-04": 3.7,
         "2026-09-05": 3,
         "2026-09-07": 1.5,
@@ -35098,14 +34975,12 @@
       "uuid": "",
       "username": "loncon96",
       "lastSeen": "2026-09-03T13:44:55.116Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.35
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -36028,13 +35903,12 @@
       "uuid": "",
       "username": "TheLordOfLoading",
       "lastSeen": "2026-09-27T11:19:29.480Z",
-      "totalPlayHours": 12.7,
+      "totalPlayHours": 12.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 12.7,
+      "playHoursLast90Days": 12.5,
       "_playDates": {
-        "2026-09-03": 0.2,
         "2026-09-04": 4.1,
         "2026-09-05": 6.9,
         "2026-09-27": 1.5
@@ -36888,7 +36762,6 @@
       "playHoursLast30Days": 0,
       "playHoursLast90Days": 1.8,
       "_playDates": {
-        "2026-09-03": 0.05,
         "2026-09-05": 0.25,
         "2026-09-06": 1.5
       }
@@ -37183,13 +37056,12 @@
       "uuid": "",
       "username": "Player_324",
       "lastSeen": "2026-09-05T12:20:33.886Z",
-      "totalPlayHours": 4.4,
+      "totalPlayHours": 0.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 4.4,
+      "playHoursLast90Days": 0.8,
       "_playDates": {
-        "2026-09-03": 3.65,
         "2026-09-05": 0.75
       }
     },
@@ -37450,13 +37322,12 @@
       "uuid": "",
       "username": "Freedom_Man13",
       "lastSeen": "2026-09-26T21:54:03.417Z",
-      "totalPlayHours": 47.5,
+      "totalPlayHours": 37.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 47.5,
+      "playHoursLast90Days": 37.8,
       "_playDates": {
-        "2026-09-03": 9.7,
         "2026-09-04": 0.45,
         "2026-09-05": 5.85,
         "2026-09-06": 6,
@@ -39020,13 +38891,12 @@
       "uuid": "",
       "username": "Murder_Drone_V",
       "lastSeen": "2026-10-30T13:17:05.522Z",
-      "totalPlayHours": 75.8,
+      "totalPlayHours": 67,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 75.8,
+      "playHoursLast90Days": 67,
       "_playDates": {
-        "2026-09-03": 8.75,
         "2026-09-04": 7.75,
         "2026-09-05": 2.3,
         "2026-09-06": 3,
@@ -39139,14 +39009,12 @@
       "uuid": "",
       "username": "Sergey_BTW",
       "lastSeen": "2026-09-03T16:02:26.018Z",
-      "totalPlayHours": 3.4,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 3.4,
-      "_playDates": {
-        "2026-09-03": 3.35
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -40057,13 +39925,12 @@
       "uuid": "",
       "username": "SansYeltsov",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 50.3,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 49.6,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 15,
-      "playHoursLast90Days": 50.3,
+      "playHoursLast90Days": 49.6,
       "_playDates": {
-        "2026-09-03": 0.65,
         "2026-09-04": 1.55,
         "2026-09-05": 0.1,
         "2026-09-06": 1.5,
@@ -40610,14 +40477,12 @@
       "uuid": "",
       "username": "klutoi7778xd",
       "lastSeen": "2026-09-03T14:14:23.494Z",
-      "totalPlayHours": 0.5,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.5,
-      "_playDates": {
-        "2026-09-03": 0.5
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -40876,13 +40741,12 @@
       "uuid": "",
       "username": "abobusXD608",
       "lastSeen": "2026-09-19T19:59:15.379Z",
-      "totalPlayHours": 15.6,
+      "totalPlayHours": 12,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 15.6,
+      "playHoursLast90Days": 12,
       "_playDates": {
-        "2026-09-03": 3.6,
         "2026-09-05": 4.5,
         "2026-09-06": 1.5,
         "2026-09-09": 1.5,
@@ -41323,13 +41187,12 @@
       "uuid": "",
       "username": "Mandarinchick",
       "lastSeen": "2026-11-02T12:43:53.501Z",
-      "totalPlayHours": 62.6,
+      "totalPlayHours": 58.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
-      "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 62.6,
+      "playHoursLast30Days": 0,
+      "playHoursLast90Days": 58.1,
       "_playDates": {
-        "2026-09-03": 4.45,
         "2026-09-04": 7.4,
         "2026-09-05": 7.218,
         "2026-09-06": 1.5,
@@ -41857,14 +41720,12 @@
       "uuid": "",
       "username": "KAMON_120",
       "lastSeen": "2026-09-03T14:20:46.932Z",
-      "totalPlayHours": 0.8,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.8,
-      "_playDates": {
-        "2026-09-03": 0.8
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -43571,7 +43432,6 @@
       "playHoursLast30Days": 0,
       "playHoursLast90Days": 0.1,
       "_playDates": {
-        "2026-09-03": 0.05,
         "2026-09-05": 0.05
       }
     },
@@ -43927,14 +43787,12 @@
       "uuid": "",
       "username": "Hozyain_Shishek",
       "lastSeen": "2026-09-03T17:24:24.331Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.35
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -44927,13 +44785,12 @@
       "uuid": "",
       "username": "gift_LOL",
       "lastSeen": "2026-11-03T18:59:08.605Z",
-      "totalPlayHours": 22.6,
+      "totalPlayHours": 16,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 22.6,
+      "playHoursLast90Days": 16,
       "_playDates": {
-        "2026-09-03": 6.55,
         "2026-09-04": 2.75,
         "2026-09-05": 4.268,
         "2026-09-11": 1.5,
@@ -45136,13 +44993,12 @@
       "uuid": "",
       "username": "Good_mimic",
       "lastSeen": "2026-09-18T10:29:46.322Z",
-      "totalPlayHours": 14.7,
+      "totalPlayHours": 9,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 14.7,
+      "playHoursLast90Days": 9,
       "_playDates": {
-        "2026-09-03": 5.65,
         "2026-09-04": 1.5,
         "2026-09-12": 1.5,
         "2026-09-13": 3,
@@ -45198,13 +45054,12 @@
       "uuid": "",
       "username": "banan_332211",
       "lastSeen": "2026-09-19T06:18:29.366Z",
-      "totalPlayHours": 8.8,
+      "totalPlayHours": 7.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 8.8,
+      "playHoursLast90Days": 7.5,
       "_playDates": {
-        "2026-09-03": 1.3,
         "2026-09-13": 1.5,
         "2026-09-14": 1.5,
         "2026-09-16": 1.5,
@@ -45492,12 +45347,12 @@
     {
       "uuid": "",
       "username": "PURPLEGUY",
-      "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 105,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 4.5,
-      "playHoursLast30Days": 34.5,
-      "playHoursLast90Days": 105,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 106.5,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 6,
+      "playHoursLast30Days": 36,
+      "playHoursLast90Days": 106.5,
       "_playDates": {
         "2026-09-05": 5.95,
         "2026-09-06": 1.5,
@@ -45548,7 +45403,8 @@
         "2026-11-21": 1.5,
         "2026-11-22": 1.5,
         "2026-11-24": 1.5,
-        "2026-11-29": 4.5
+        "2026-11-29": 4.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -45621,13 +45477,12 @@
       "uuid": "",
       "username": "Babosik02",
       "lastSeen": "2026-11-16T07:36:06.350Z",
-      "totalPlayHours": 52.3,
+      "totalPlayHours": 50.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 52.3,
+      "playHoursLast90Days": 50.2,
       "_playDates": {
-        "2026-09-03": 2.1,
         "2026-09-04": 3.1,
         "2026-09-05": 0.6,
         "2026-09-07": 3,
@@ -45776,13 +45631,12 @@
       "uuid": "",
       "username": "sansgaster",
       "lastSeen": "2026-10-11T13:15:02.926Z",
-      "totalPlayHours": 22,
+      "totalPlayHours": 20.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 22,
+      "playHoursLast90Days": 20.1,
       "_playDates": {
-        "2026-09-03": 1.9,
         "2026-09-04": 0.95,
         "2026-09-05": 1.15,
         "2026-09-10": 1.5,
@@ -48990,13 +48844,12 @@
       "uuid": "",
       "username": "Kneecaps2971",
       "lastSeen": "2026-09-06T14:18:19.214Z",
-      "totalPlayHours": 5.7,
+      "totalPlayHours": 3.6,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 5.7,
+      "playHoursLast90Days": 3.6,
       "_playDates": {
-        "2026-09-03": 2.05,
         "2026-09-04": 2.15,
         "2026-09-06": 1.5
       }
@@ -49049,14 +48902,12 @@
       "uuid": "",
       "username": "KuzV1ad",
       "lastSeen": "2026-09-03T13:36:24.403Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.1
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -49293,13 +49144,12 @@
       "uuid": "",
       "username": "EnderIsNowPurple",
       "lastSeen": "2026-09-29T14:12:28.294Z",
-      "totalPlayHours": 3.1,
+      "totalPlayHours": 3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 3.1,
+      "playHoursLast90Days": 3,
       "_playDates": {
-        "2026-09-03": 0.15,
         "2026-09-28": 1.5,
         "2026-09-29": 1.5
       }
@@ -49451,13 +49301,12 @@
       "uuid": "",
       "username": "loneli76",
       "lastSeen": "2026-11-29T11:26:53.468Z",
-      "totalPlayHours": 105.8,
+      "totalPlayHours": 96,
       "playHoursToday": 0,
-      "playHoursLast7Days": 3,
-      "playHoursLast30Days": 16.5,
-      "playHoursLast90Days": 105.8,
+      "playHoursLast7Days": 1.5,
+      "playHoursLast30Days": 15,
+      "playHoursLast90Days": 96,
       "_playDates": {
-        "2026-09-03": 9.8,
         "2026-09-04": 6.75,
         "2026-09-05": 9.718,
         "2026-09-07": 1.5,
@@ -50087,14 +49936,12 @@
       "uuid": "",
       "username": "MrGolden1987",
       "lastSeen": "2026-09-03T17:16:22.937Z",
-      "totalPlayHours": 1.9,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.9,
-      "_playDates": {
-        "2026-09-03": 1.95
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -50133,13 +49980,12 @@
       "uuid": "",
       "username": "TheVemund",
       "lastSeen": "2026-12-01T15:12:19.158Z",
-      "totalPlayHours": 119.6,
-      "playHoursToday": 1.5,
+      "totalPlayHours": 114.8,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 19.5,
-      "playHoursLast90Days": 119.6,
+      "playHoursLast90Days": 114.8,
       "_playDates": {
-        "2026-09-03": 4.8,
         "2026-09-04": 5.05,
         "2026-09-05": 10.768,
         "2026-09-06": 3,
@@ -50595,13 +50441,12 @@
       "uuid": "",
       "username": "sabun4444",
       "lastSeen": "2026-09-12T07:47:44.350Z",
-      "totalPlayHours": 30.5,
+      "totalPlayHours": 26.9,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 30.5,
+      "playHoursLast90Days": 26.9,
       "_playDates": {
-        "2026-09-03": 3.6,
         "2026-09-04": 6.8,
         "2026-09-05": 9.6,
         "2026-09-06": 3,
@@ -50736,14 +50581,12 @@
       "uuid": "",
       "username": "PWGood",
       "lastSeen": "2026-09-03T16:44:25.972Z",
-      "totalPlayHours": 0.5,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.5,
-      "_playDates": {
-        "2026-09-03": 0.45
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -50859,13 +50702,12 @@
       "uuid": "",
       "username": "Ilya2419",
       "lastSeen": "2026-11-24T18:04:07.237Z",
-      "totalPlayHours": 5.7,
+      "totalPlayHours": 4.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 5.7,
+      "playHoursLast90Days": 4.7,
       "_playDates": {
-        "2026-09-03": 1,
         "2026-09-04": 2.85,
         "2026-09-05": 0.35,
         "2026-11-24": 1.5
@@ -51018,14 +50860,12 @@
       "uuid": "",
       "username": "Deequd",
       "lastSeen": "2026-09-03T13:36:24.403Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.05
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -51822,14 +51662,12 @@
       "uuid": "",
       "username": "wizzy_pint",
       "lastSeen": "2026-09-03T07:00:57.385Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.25
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -52182,13 +52020,12 @@
       "uuid": "",
       "username": "Fortunal3",
       "lastSeen": "2026-11-30T01:33:17.363Z",
-      "totalPlayHours": 52.5,
+      "totalPlayHours": 50.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 9,
-      "playHoursLast90Days": 52.5,
+      "playHoursLast90Days": 50.4,
       "_playDates": {
-        "2026-09-03": 2.15,
         "2026-09-04": 0.25,
         "2026-09-05": 0.6,
         "2026-09-06": 1.5,
@@ -52784,13 +52621,12 @@
       "uuid": "",
       "username": "Ase1_vm",
       "lastSeen": "2026-09-04T22:20:33.014Z",
-      "totalPlayHours": 5.7,
+      "totalPlayHours": 5.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 5.7,
+      "playHoursLast90Days": 5.4,
       "_playDates": {
-        "2026-09-03": 0.3,
         "2026-09-04": 4.351,
         "2026-09-05": 1.05
       }
@@ -52909,13 +52745,12 @@
       "uuid": "",
       "username": "AnRisk",
       "lastSeen": "2026-11-20T16:39:30.694Z",
-      "totalPlayHours": 41,
+      "totalPlayHours": 30,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 10.5,
-      "playHoursLast90Days": 41,
+      "playHoursLast90Days": 30,
       "_playDates": {
-        "2026-09-03": 11,
         "2026-09-04": 6.101,
         "2026-09-05": 2.85,
         "2026-09-13": 1.5,
@@ -53567,13 +53402,12 @@
       "uuid": "",
       "username": "Gregg_76",
       "lastSeen": "2026-11-23T10:15:27.140Z",
-      "totalPlayHours": 22.5,
+      "totalPlayHours": 21.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 9,
-      "playHoursLast90Days": 22.5,
+      "playHoursLast90Days": 21.4,
       "_playDates": {
-        "2026-09-03": 1.15,
         "2026-09-04": 3.35,
         "2026-09-05": 3,
         "2026-09-11": 1.5,
@@ -54020,13 +53854,12 @@
       "uuid": "",
       "username": "GEMELI",
       "lastSeen": "2026-09-17T15:10:04.131Z",
-      "totalPlayHours": 13.3,
+      "totalPlayHours": 6.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 13.3,
+      "playHoursLast90Days": 6.3,
       "_playDates": {
-        "2026-09-03": 6.95,
         "2026-09-04": 3.3,
         "2026-09-08": 1.5,
         "2026-09-17": 1.5
@@ -54179,13 +54012,12 @@
       "uuid": "",
       "username": "LEBUK",
       "lastSeen": "2026-09-05T12:54:21.615Z",
-      "totalPlayHours": 3.1,
+      "totalPlayHours": 1.9,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 3.1,
+      "playHoursLast90Days": 1.9,
       "_playDates": {
-        "2026-09-03": 1.2,
         "2026-09-05": 1.918
       }
     },
@@ -54193,13 +54025,12 @@
       "uuid": "",
       "username": "bashka404",
       "lastSeen": "2026-09-04T18:20:33.250Z",
-      "totalPlayHours": 4.5,
+      "totalPlayHours": 0.8,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 4.5,
+      "playHoursLast90Days": 0.8,
       "_playDates": {
-        "2026-09-03": 3.65,
         "2026-09-04": 0.85
       }
     },
@@ -54367,7 +54198,6 @@
       "playHoursLast30Days": 0,
       "playHoursLast90Days": 2.4,
       "_playDates": {
-        "2026-09-03": 0.05,
         "2026-09-04": 0.85,
         "2026-10-16": 1.5
       }
@@ -54820,13 +54650,12 @@
       "uuid": "",
       "username": "JustFrolik",
       "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 37.9,
+      "totalPlayHours": 34.5,
       "playHoursToday": 0,
       "playHoursLast7Days": 4.5,
       "playHoursLast30Days": 7.5,
-      "playHoursLast90Days": 37.9,
+      "playHoursLast90Days": 34.5,
       "_playDates": {
-        "2026-09-03": 3.35,
         "2026-09-30": 1.5,
         "2026-10-01": 3,
         "2026-10-03": 1.5,
@@ -54885,14 +54714,12 @@
       "uuid": "",
       "username": "RONYA24KRT",
       "lastSeen": "2026-09-03T15:52:23.786Z",
-      "totalPlayHours": 1.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.3,
-      "_playDates": {
-        "2026-09-03": 1.3
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -55041,13 +54868,12 @@
       "uuid": "",
       "username": "Alienratpip",
       "lastSeen": "2026-09-07T18:04:09.200Z",
-      "totalPlayHours": 10.6,
+      "totalPlayHours": 8.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 10.6,
+      "playHoursLast90Days": 8.3,
       "_playDates": {
-        "2026-09-03": 2.35,
         "2026-09-04": 5.25,
         "2026-09-05": 1.5,
         "2026-09-07": 1.5
@@ -55090,13 +54916,12 @@
       "uuid": "",
       "username": "semengys",
       "lastSeen": "2026-11-10T09:22:24.662Z",
-      "totalPlayHours": 37.9,
+      "totalPlayHours": 33,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 3,
-      "playHoursLast90Days": 37.9,
+      "playHoursLast90Days": 33,
       "_playDates": {
-        "2026-09-03": 4.95,
         "2026-09-04": 1.45,
         "2026-09-09": 1.5,
         "2026-09-11": 1.5,
@@ -55490,13 +55315,12 @@
       "uuid": "",
       "username": "Dezenti",
       "lastSeen": "2026-09-12T15:09:10.971Z",
-      "totalPlayHours": 14.9,
+      "totalPlayHours": 13.3,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 14.9,
+      "playHoursLast90Days": 13.3,
       "_playDates": {
-        "2026-09-03": 1.6,
         "2026-09-04": 5.15,
         "2026-09-05": 2.168,
         "2026-09-06": 3,
@@ -55707,13 +55531,12 @@
       "uuid": "",
       "username": "Zakha_Games2015",
       "lastSeen": "2026-11-25T12:03:39.957Z",
-      "totalPlayHours": 21.6,
+      "totalPlayHours": 21.3,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 21.6,
+      "playHoursLast90Days": 21.3,
       "_playDates": {
-        "2026-09-03": 0.35,
         "2026-09-04": 0.1,
         "2026-09-05": 0.2,
         "2026-09-06": 3,
@@ -55897,7 +55720,7 @@
       "username": "igorGG1523",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 16.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 13.5,
       "playHoursLast90Days": 16.5,
@@ -56067,13 +55890,12 @@
       "uuid": "",
       "username": "nikitapuyandaev",
       "lastSeen": "2026-09-05T10:38:25.255Z",
-      "totalPlayHours": 3.5,
+      "totalPlayHours": 3.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 3.5,
+      "playHoursLast90Days": 3.2,
       "_playDates": {
-        "2026-09-03": 0.3,
         "2026-09-04": 1.2,
         "2026-09-05": 2
       }
@@ -56510,14 +56332,12 @@
       "uuid": "",
       "username": "bill",
       "lastSeen": "2026-09-03T12:42:22.511Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.25
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -56644,13 +56464,12 @@
       "uuid": "",
       "username": "DreamPumpkin1",
       "lastSeen": "2026-09-21T16:49:08.569Z",
-      "totalPlayHours": 9.8,
+      "totalPlayHours": 8.9,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 9.8,
+      "playHoursLast90Days": 8.9,
       "_playDates": {
-        "2026-09-03": 0.9,
         "2026-09-04": 1.35,
         "2026-09-05": 1.55,
         "2026-09-06": 1.5,
@@ -56776,13 +56595,12 @@
       "uuid": "",
       "username": "Nosok",
       "lastSeen": "2026-09-12T11:56:53.306Z",
-      "totalPlayHours": 21.2,
+      "totalPlayHours": 16.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 21.2,
+      "playHoursLast90Days": 16.1,
       "_playDates": {
-        "2026-09-03": 5.05,
         "2026-09-04": 8.4,
         "2026-09-05": 4.718,
         "2026-09-06": 1.5,
@@ -56815,14 +56633,12 @@
       "uuid": "",
       "username": "N_timer",
       "lastSeen": "2026-09-03T14:18:30.311Z",
-      "totalPlayHours": 2,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 2,
-      "_playDates": {
-        "2026-09-03": 2
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -56839,13 +56655,12 @@
       "uuid": "",
       "username": "Tiphling",
       "lastSeen": "2026-09-04T08:34:24.847Z",
-      "totalPlayHours": 1.6,
+      "totalPlayHours": 1.4,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.6,
+      "playHoursLast90Days": 1.4,
       "_playDates": {
-        "2026-09-03": 0.2,
         "2026-09-04": 1.35
       }
     },
@@ -56853,39 +56668,34 @@
       "uuid": "",
       "username": "Henroloo",
       "lastSeen": "2026-09-03T07:16:25.443Z",
-      "totalPlayHours": 1.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.1,
-      "_playDates": {
-        "2026-09-03": 1.1
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "67boss1",
       "lastSeen": "2026-09-03T15:58:23.689Z",
-      "totalPlayHours": 2.8,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 2.8,
-      "_playDates": {
-        "2026-09-03": 2.8
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "Cassius",
       "lastSeen": "2026-09-04T13:06:24.349Z",
-      "totalPlayHours": 1.2,
+      "totalPlayHours": 0.2,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.2,
+      "playHoursLast90Days": 0.2,
       "_playDates": {
-        "2026-09-03": 1,
         "2026-09-04": 0.2
       }
     },
@@ -56893,130 +56703,111 @@
       "uuid": "",
       "username": "sUp4iK3168",
       "lastSeen": "2026-09-03T13:18:25.627Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.05
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "Darth_Revan1727",
       "lastSeen": "2026-09-03T14:10:36.627Z",
-      "totalPlayHours": 1.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 1.1,
-      "_playDates": {
-        "2026-09-03": 1.05
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "wincoin09",
       "lastSeen": "2026-09-03T13:40:37.119Z",
-      "totalPlayHours": 0.2,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.2,
-      "_playDates": {
-        "2026-09-03": 0.2
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "stalin676767",
       "lastSeen": "2026-09-03T14:28:30.324Z",
-      "totalPlayHours": 0.5,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.5,
-      "_playDates": {
-        "2026-09-03": 0.5
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "LavaGlitch",
       "lastSeen": "2026-09-03T13:44:55.116Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.35
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "Dream_dre_am",
       "lastSeen": "2026-09-03T13:44:55.116Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.3
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "Sh0mpl18",
       "lastSeen": "2026-09-03T14:26:32.360Z",
-      "totalPlayHours": 0.7,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.7,
-      "_playDates": {
-        "2026-09-03": 0.7
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "KIRA69",
       "lastSeen": "2026-09-03T14:08:23.565Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.1
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "0_0progect0_0",
       "lastSeen": "2026-09-03T14:22:21.410Z",
-      "totalPlayHours": 0.2,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.2,
-      "_playDates": {
-        "2026-09-03": 0.2
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "LYKI_CRAMBL",
       "lastSeen": "2026-09-04T15:50:33.458Z",
-      "totalPlayHours": 6.6,
+      "totalPlayHours": 3.1,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 6.6,
+      "playHoursLast90Days": 3.1,
       "_playDates": {
-        "2026-09-03": 3.45,
         "2026-09-04": 3.1
       }
     },
@@ -57024,78 +56815,67 @@
       "uuid": "",
       "username": "rfqwervtqrbvq",
       "lastSeen": "2026-09-03T14:40:38.834Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.15
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "dryfheke",
       "lastSeen": "2026-09-03T15:04:22.948Z",
-      "totalPlayHours": 0.1,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.15
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "Marker1073",
       "lastSeen": "2026-09-03T15:30:50.463Z",
-      "totalPlayHours": 0.2,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.2,
-      "_playDates": {
-        "2026-09-03": 0.2
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "ne_Pyclan_to4no",
       "lastSeen": "2026-09-03T17:44:25.446Z",
+      "totalPlayHours": 0,
+      "playHoursToday": 0,
+      "playHoursLast7Days": 0,
+      "playHoursLast30Days": 0,
+      "playHoursLast90Days": 0,
+      "_playDates": {}
+    },
+    {
+      "uuid": "",
+      "username": "xyeglot3000orang",
+      "lastSeen": "2026-09-03T17:54:22.981Z",
+      "totalPlayHours": 0,
+      "playHoursToday": 0,
+      "playHoursLast7Days": 0,
+      "playHoursLast30Days": 0,
+      "playHoursLast90Days": 0,
+      "_playDates": {}
+    },
+    {
+      "uuid": "",
+      "username": "Yaishnica",
+      "lastSeen": "2026-09-05T12:18:22.324Z",
       "totalPlayHours": 0.7,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
       "playHoursLast90Days": 0.7,
       "_playDates": {
-        "2026-09-03": 0.65
-      }
-    },
-    {
-      "uuid": "",
-      "username": "xyeglot3000orang",
-      "lastSeen": "2026-09-03T17:54:22.981Z",
-      "totalPlayHours": 0.1,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 0,
-      "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.1,
-      "_playDates": {
-        "2026-09-03": 0.05
-      }
-    },
-    {
-      "uuid": "",
-      "username": "Yaishnica",
-      "lastSeen": "2026-09-05T12:18:22.324Z",
-      "totalPlayHours": 0.8,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 0,
-      "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.8,
-      "_playDates": {
-        "2026-09-03": 0.05,
         "2026-09-05": 0.7
       }
     },
@@ -57103,27 +56883,23 @@
       "uuid": "",
       "username": "acrobaby",
       "lastSeen": "2026-09-03T19:44:25.781Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.25
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
       "username": "KiraK1rka",
       "lastSeen": "2026-09-03T19:44:25.781Z",
-      "totalPlayHours": 0.3,
+      "totalPlayHours": 0,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
       "playHoursLast30Days": 0,
-      "playHoursLast90Days": 0.3,
-      "_playDates": {
-        "2026-09-03": 0.25
-      }
+      "playHoursLast90Days": 0,
+      "_playDates": {}
     },
     {
       "uuid": "",
@@ -58471,7 +58247,7 @@
       "totalPlayHours": 39,
       "playHoursToday": 0,
       "playHoursLast7Days": 0,
-      "playHoursLast30Days": 4.5,
+      "playHoursLast30Days": 3,
       "playHoursLast90Days": 39,
       "_playDates": {
         "2026-09-15": 1.5,
@@ -59010,12 +58786,12 @@
     {
       "uuid": "",
       "username": "AneMaks",
-      "lastSeen": "2026-11-02T12:43:53.501Z",
-      "totalPlayHours": 25.5,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 0,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 27,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 1.5,
-      "playHoursLast90Days": 25.5,
+      "playHoursLast90Days": 27,
       "_playDates": {
         "2026-09-21": 3,
         "2026-09-22": 3,
@@ -59031,7 +58807,8 @@
         "2026-10-28": 1.5,
         "2026-10-29": 1.5,
         "2026-11-01": 1.5,
-        "2026-11-02": 1.5
+        "2026-11-02": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -59561,7 +59338,7 @@
       "username": "Supovar",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 28.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 3,
       "playHoursLast90Days": 28.5,
@@ -59744,7 +59521,7 @@
       "lastSeen": "2026-11-28T21:30:02.946Z",
       "totalPlayHours": 28.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 4.5,
+      "playHoursLast7Days": 3,
       "playHoursLast30Days": 15,
       "playHoursLast90Days": 28.5,
       "_playDates": {
@@ -59846,7 +59623,7 @@
       "username": "I_loveParahurutu",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 27,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 10.5,
       "playHoursLast90Days": 27,
@@ -59963,7 +59740,7 @@
       "username": "MATTebf5real",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 37.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 15,
       "playHoursLast90Days": 37.5,
@@ -60359,7 +60136,7 @@
       "username": "QuartizUwU",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 69,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 6,
       "playHoursLast30Days": 34.5,
       "playHoursLast90Days": 69,
@@ -60594,12 +60371,12 @@
     {
       "uuid": "",
       "username": "Naqshka",
-      "lastSeen": "2026-11-28T13:50:54.620Z",
-      "totalPlayHours": 67.5,
-      "playHoursToday": 0,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 69,
+      "playHoursToday": 1.5,
       "playHoursLast7Days": 6,
-      "playHoursLast30Days": 33,
-      "playHoursLast90Days": 67.5,
+      "playHoursLast30Days": 34.5,
+      "playHoursLast90Days": 69,
       "_playDates": {
         "2026-10-14": 3,
         "2026-10-15": 1.5,
@@ -60634,7 +60411,8 @@
         "2026-11-22": 1.5,
         "2026-11-25": 1.5,
         "2026-11-27": 1.5,
-        "2026-11-28": 3
+        "2026-11-28": 3,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -60880,7 +60658,7 @@
       "username": "DaveRofls",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 34.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 3,
       "playHoursLast30Days": 19.5,
       "playHoursLast90Days": 34.5,
@@ -62287,17 +62065,18 @@
     {
       "uuid": "",
       "username": "Dregans999",
-      "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 6,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
-      "playHoursLast30Days": 6,
-      "playHoursLast90Days": 6,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 7.5,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 3,
+      "playHoursLast30Days": 7.5,
+      "playHoursLast90Days": 7.5,
       "_playDates": {
         "2026-11-16": 1.5,
         "2026-11-20": 1.5,
         "2026-11-21": 1.5,
-        "2026-11-30": 1.5
+        "2026-11-30": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -62450,19 +62229,20 @@
     {
       "uuid": "",
       "username": "TheHollowSkull",
-      "lastSeen": "2026-11-29T19:28:57.433Z",
-      "totalPlayHours": 9,
-      "playHoursToday": 0,
-      "playHoursLast7Days": 3,
-      "playHoursLast30Days": 9,
-      "playHoursLast90Days": 9,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 10.5,
+      "playHoursToday": 1.5,
+      "playHoursLast7Days": 4.5,
+      "playHoursLast30Days": 10.5,
+      "playHoursLast90Days": 10.5,
       "_playDates": {
         "2026-11-20": 1.5,
         "2026-11-21": 1.5,
         "2026-11-22": 1.5,
         "2026-11-23": 1.5,
         "2026-11-28": 1.5,
-        "2026-11-29": 1.5
+        "2026-11-29": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -62510,7 +62290,7 @@
       "lastSeen": "2026-11-28T13:50:54.620Z",
       "totalPlayHours": 4.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 3,
+      "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 4.5,
       "playHoursLast90Days": 4.5,
       "_playDates": {
@@ -62566,7 +62346,7 @@
       "lastSeen": "2026-11-25T12:03:39.957Z",
       "totalPlayHours": 1.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 1.5,
       "_playDates": {
@@ -62579,7 +62359,7 @@
       "lastSeen": "2026-11-25T12:03:39.957Z",
       "totalPlayHours": 1.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 1.5,
       "_playDates": {
@@ -62589,16 +62369,17 @@
     {
       "uuid": "",
       "username": "Mark2013mk",
-      "lastSeen": "2026-11-30T10:58:39.362Z",
-      "totalPlayHours": 6,
-      "playHoursToday": 0,
+      "lastSeen": "2026-12-02T13:10:55.545Z",
+      "totalPlayHours": 7.5,
+      "playHoursToday": 1.5,
       "playHoursLast7Days": 6,
-      "playHoursLast30Days": 6,
-      "playHoursLast90Days": 6,
+      "playHoursLast30Days": 7.5,
+      "playHoursLast90Days": 7.5,
       "_playDates": {
         "2026-11-25": 1.5,
         "2026-11-29": 3,
-        "2026-11-30": 1.5
+        "2026-11-30": 1.5,
+        "2026-12-02": 1.5
       }
     },
     {
@@ -62607,7 +62388,7 @@
       "lastSeen": "2026-11-25T12:03:39.957Z",
       "totalPlayHours": 1.5,
       "playHoursToday": 0,
-      "playHoursLast7Days": 1.5,
+      "playHoursLast7Days": 0,
       "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 1.5,
       "_playDates": {
@@ -62684,7 +62465,7 @@
       "username": "trugold",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 1.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 1.5,
@@ -62697,7 +62478,7 @@
       "username": "FAISE7364",
       "lastSeen": "2026-12-01T15:12:19.158Z",
       "totalPlayHours": 1.5,
-      "playHoursToday": 1.5,
+      "playHoursToday": 0,
       "playHoursLast7Days": 1.5,
       "playHoursLast30Days": 1.5,
       "playHoursLast90Days": 1.5,
@@ -62708,12 +62489,12 @@
   ],
   "todayIntervals": [
     {
-      "timestamp": "2026-11-30T23:58:08.021Z",
-      "playersOnline": 2
-    },
-    {
       "timestamp": "2026-12-01T15:12:19.158Z",
       "playersOnline": 25
+    },
+    {
+      "timestamp": "2026-12-02T13:10:55.545Z",
+      "playersOnline": 14
     }
   ]
 }
