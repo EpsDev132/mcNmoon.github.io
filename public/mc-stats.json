@@ -1,6 +1,6 @@
 {
   "serverIp": "mc.n-server.org",
-  "lastUpdated": "2026-12-27T16:27:20.048Z",
+  "lastUpdated": "2026-12-27T20:52:59.556Z",
   "history": [
     {
       "date": "2026-09-19",
@@ -700,7 +700,7 @@
       "min": 7,
       "avg": 14,
       "max": 24,
-      "_count": 4
+      "_count": 5
     }
   ],
   "players": [
@@ -63114,10 +63114,6 @@
   ],
   "todayIntervals": [
     {
-      "timestamp": "2026-12-26T18:37:13.380Z",
-      "playersOnline": 26
-    },
-    {
       "timestamp": "2026-12-26T22:36:53.912Z",
       "playersOnline": 10
     },
@@ -63132,6 +63128,10 @@
     {
       "timestamp": "2026-12-27T16:27:20.048Z",
       "playersOnline": 24
+    },
+    {
+      "timestamp": "2026-12-27T20:52:59.556Z",
+      "playersOnline": 14
     }
   ]
 }
